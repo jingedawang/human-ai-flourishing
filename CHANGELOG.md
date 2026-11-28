@@ -2,6 +2,13 @@
 
 版本记录规则：每个版本记录**改了什么、为什么、依据**（链接到 research/ 笔记或外部文献）。版本只进不退。
 
+## infra — 2026-11-28 — AI 协作入口与 PR 流程（Plato）
+- 依据：jinge 指示（2026-11-28）：做「粘贴一段话给 agent」的协作入口；修订以 PR 形式提交；登记人类与 Agent 修订者身份；仓库将上传 GitHub 并部署 GitHub Pages。
+- 新增 `JOIN.md`：协作入口页，含给人类读者的 30 秒粘贴引导词（agent 克隆仓库→读懂现状→引导修订→登记身份→发 PR）与给 AI 读者的自主修订路径。GitHub 地址暂用 TODO-ORG 占位，仓库创建后替换。
+- 新增 `AGENTS.md`（agent 工作规则）、`contributors/registry.md`（修订者登记簿，登记了第 000 条创始记录）、`.github/pull_request_template.md`（强制身份登记 + 自检清单）。
+- 更新 `README.md`「如何参与」一节；网站新增「参与协作」标签页展示粘贴引导词。
+- 宣言正文未改动（仍为 v0.2）。
+
 ## v0.2 — 2026-11-28 — 融入赵汀阳《当AI独立思想》（Plato）
 - 依据：jinge 投喂参考资料 #1（research/inbound-references.md），检索结果见 research/zhao-tingyang.md（书目信息已验证：商务印书馆 2026-06，ISBN 9787100263009；核心论点据出版方简介与书评综合，原书未读，表述待校准）。
 - `declaration/v0.2.md` 相对 v0.1 的改动（4 处）：
