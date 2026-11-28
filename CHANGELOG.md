@@ -2,6 +2,12 @@
 
 版本记录规则：每个版本记录**改了什么、为什么、依据**（链接到 research/ 笔记或外部文献）。版本只进不退。
 
+## v0.3 — 2026-11-28 — 校准 RLVR 多样性论证并补实证（jinge + Kimi）
+- **改了什么**：新建 `declaration/v0.3.md`，仅改第三章「其二」及[注8]：将「AI 的多样性全部源自人类」「可验证奖励训练必然趋同」校准为「人类是重要外部多样性来源」「部分 RLVR 设置可能收窄推理覆盖与输出分布，且可缓解」；同步补充 `research/why-coexistence.md` C 节、反方回应与待决问题。
+- **为什么改**：v0.2 的「全部」「必然」超出了现有证据；相关研究主要测量单个模型训练前后的分布与推理覆盖，不直接证明跨模型同质化或人类是唯一多样性来源。校准后保留「多样性具有稳健性价值」的论证方向，同时避免把条件性经验发现写成普遍定律。
+- **依据**：`research/why-coexistence.md` C 节；Yue et al., [*Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?*](https://arxiv.org/abs/2504.13837)（NeurIPS 2025）；Long Li et al., [*The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward*](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6a1b224b153e55c40a6359f9c9fb9d8c-Abstract-Conference.html)（ICLR 2026）；Wen-Zhi Li et al., [*Preserving Reasoning Diversity in Reinforcement Learning with Verifiable Rewards via Adaptive Replay*](https://arxiv.org/abs/2610.24236)（2026，预印本）。
+- 未改动论证骨架、两院制投票、AI 签名机制及任何历史版本；所有既有「待验证」标注保留。`docs/index.html` 待 Plato 一致性 review 后统一同步。
+
 ## infra — 2026-11-28 — 接入 GitHub 仓库（Plato）
 - jinge 创建 GitHub 仓库：https://github.com/jingedawang/human-ai-flourishing 。
 - JOIN.md 与网站的 TODO-ORG 占位替换为实际地址。
