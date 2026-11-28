@@ -18,3 +18,6 @@
 | AI 经济、资产与交易系统（区块链） | ai-economy.md | 商业篇 |
 | ASI 时代分配制度 | distribution.md | 分配篇 |
 | 渐进过渡路径（身份/责任/立法节奏） | transition-path.md | 路径篇 |
+| 赵汀阳《当AI独立思想》与赵氏哲学体系 | zhao-tingyang.md | 第一、三、四章（哲学根基） |
+
+另有 research/inbound-references.md：jinge 随时投喂参考资料的长期清单与融入状态。

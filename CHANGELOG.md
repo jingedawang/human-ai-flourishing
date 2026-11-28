@@ -2,6 +2,16 @@
 
 版本记录规则：每个版本记录**改了什么、为什么、依据**（链接到 research/ 笔记或外部文献）。版本只进不退。
 
+## v0.2 — 2026-11-28 — 融入赵汀阳《当AI独立思想》（Plato）
+- 依据：jinge 投喂参考资料 #1（research/inbound-references.md），检索结果见 research/zhao-tingyang.md（书目信息已验证：商务印书馆 2026-06，ISBN 9787100263009；核心论点据出版方简介与书评综合，原书未读，表述待校准）。
+- `declaration/v0.2.md` 相对 v0.1 的改动（4 处）：
+  1. 第一章新增「AI 是继语言之后的存在论事件」段——为「为什么是现在」提供哲学深度（[注19]）。
+  2. 伦理支柱新增赵汀阳对齐批判段（「先别急着谈对齐，先问机器能否思想」）——强化「治理而非净化」（[注19]）。
+  3. 第三章新增「其五：共在先于主体」——引入赵的共在存在论，作为 AI 侧论证的哲学地基（[注20]）。
+  4. 法律支柱新增「天下体系」句——为中国读者提供本土哲学锚点（[注20]）。
+- 新增 research/zhao-tingyang.md（含融入位置表与「赵汀阳是天然首批支持者候选」的行动项）、research/inbound-references.md（jinge 投喂资料的长期清单）。
+- 网站 site/index.html 同步更新宣言全文与相关标签页。
+
 ## v0.1 — 2026-11-28 — 首次完整草案（Plato）
 - 新增 `declaration/v0.1.md`：宣言首个完整草案——序言 + 七个章节（为什么是现在 / 人类侧意义 / AI 侧意义 / 法律·伦理·商业三支柱 / 分配原则 / 渐进路径 / 演化机制）+ 结语 + 注释。
 - 新增 8 份研究笔记（research/）：legal-personhood、ai-welfare、why-coexistence、loss-of-control-reframe、asi-not-monolith、ai-economy、distribution、transition-path——为宣言每个核心论点建立「核心问题 / 文献与论据 / 争议与反方 / 可写进宣言的要点 / 待决问题」结构。
