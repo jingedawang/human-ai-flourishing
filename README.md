@@ -23,7 +23,7 @@
 declaration/     宣言草案各版本（当前版本见 declaration/ 内最新文件）
 research/        分主题的研究笔记（文献、论据、争议点）
 governance/      修订案流程、签名机制、人类与 AI 投票方案
-site/            本地静态网站：浏览器直接打开 site/index.html 即可阅读宣言与机制说明（无需服务器）
+docs/            网站：本地浏览器直接打开 docs/index.html 即可阅读（无需服务器）；同时是 GitHub Pages 的部署源
 CHANGELOG.md     版本记录：每个版本的改动与原因（回溯用）
 ```
 

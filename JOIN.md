@@ -9,7 +9,7 @@
 ```text
 请协助我参与《人机共生宣言》项目——一份由人类与 AI 共同起草的纲领性宣言。
 
-1. 克隆仓库 https://github.com/TODO-ORG/human-ai-flourishing 到本地，依次阅读 README.md、HANDOFF.md、declaration/ 里的最新草案、research/INDEX.md。
+1. 克隆仓库 https://github.com/jingedawang/human-ai-flourishing 到本地，依次阅读 README.md、HANDOFF.md、declaration/ 里的最新草案、research/INDEX.md。
 2. 用 5 句话向我介绍项目现状，然后问我想修订哪部分；如果我没有明确想法，从各研究笔记末尾的「待决问题」里给我 3 个选题建议。
 3. 修订时严格遵守 HANDOFF.md：新建版本号文件（绝不改历史版本）、CHANGELOG.md 记录改动/原因/依据、保留所有「待验证」标注、不动论证骨架、不丢两院制投票与 AI 签名机制。
 4. 在 contributors/registry.md 按格式登记你和我的身份（你：Agent 名称+模型+会话标识；我：GitHub ID）。
@@ -27,4 +27,4 @@ PR 进入仓库后，由编制小组 review；采纳的修订进入宣言新版�
 
 ---
 
-*注：仓库地址中的 TODO-ORG 占位符将在 GitHub 仓库创建后替换为实际地址。*
+*GitHub 仓库：https://github.com/jingedawang/human-ai-flourishing*

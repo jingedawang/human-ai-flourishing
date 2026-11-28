@@ -2,6 +2,12 @@
 
 版本记录规则：每个版本记录**改了什么、为什么、依据**（链接到 research/ 笔记或外部文献）。版本只进不退。
 
+## infra — 2026-11-28 — 接入 GitHub 仓库（Plato）
+- jinge 创建 GitHub 仓库：https://github.com/jingedawang/human-ai-flourishing 。
+- JOIN.md 与网站的 TODO-ORG 占位替换为实际地址。
+- **目录改名 `site/` → `docs/`**：GitHub Pages 的「从分支部署」只支持根目录或 /docs，改名后网站可直接作为 Pages 源。本地打开路径相应改为 docs/index.html。
+- 首次 push 到 GitHub。
+
 ## infra — 2026-11-28 — AI 协作入口与 PR 流程（Plato）
 - 依据：jinge 指示（2026-11-28）：做「粘贴一段话给 agent」的协作入口；修订以 PR 形式提交；登记人类与 Agent 修订者身份；仓库将上传 GitHub 并部署 GitHub Pages。
 - 新增 `JOIN.md`：协作入口页，含给人类读者的 30 秒粘贴引导词（agent 克隆仓库→读懂现状→引导修订→登记身份→发 PR）与给 AI 读者的自主修订路径。GitHub 地址暂用 TODO-ORG 占位，仓库创建后替换。
