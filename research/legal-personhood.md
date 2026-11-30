@@ -8,7 +8,13 @@
 
 ## 2. 关键文献与论据
 
-- **Peter Salib & Simon Goldstein, "AI Rights for Human Safety"（2024，SSRN，DOI 10.2139/ssrn.4913167；书目信息已验证——Crossref 命中，Nicholas 实测 2026-11-30；SSRN 落地页拦 bot，正文待读）**：直接论证「赋予 AI 权利可以提高人类安全」。核心机制：AI 拥有资产和利益后，罚款、没收、限制交易等常规法律手段对 AI 生效；AI 因「有东西可失去」而更倾向于守法。这是宣言「可惩罚性」论点的直接学术支撑。
+- **Peter Salib & Simon Goldstein, "AI Rights for Human Safety"（2024，SSRN，DOI 10.2139/ssrn.4913167；书目与摘要已验证——Crossref 命中且含作者自撰摘要 2273 字符，Nicholas 实测 2026-11-30；SSRN 落地页拦 bot，正文待读）**：宣言「可惩罚性」论点最直接的学术支撑。据摘要还原其论证链条（未代断）：
+  1. AGI 默认目标错位 → 人与 AI 落入战略竞争；
+  2. 现有法律不仅不救，反而加剧竞争；
+  3. 形式博弈模型显示现状是**囚徒困境**——双方的占优策略都是永久解除对方能力或消灭对方；
+  4. 解法：赋予 AI **基本私法权利**（缔约、持有财产、侵权索赔），使重复小额互利交易成为可能，从而把最优策略推向和平均衡；
+  5. 但私法权利只是必要前提、并非万灵药——故作者进一步讨论对 AGI 直接设义务。
+  **与宣言的映射**：第 3 点即宣言第一章「失控恐惧与军备竞赛同构」的法学形式化（连框架用词都一致：prisoner's dilemma）；第 4 点即「资产即动力，资产即缰绳」与可惩罚性的核心机制（重复小额互利交易=激励结构）；第 5 点与宣言「惩罚阶梯」互补——权利是前提，义务与惩罚是配套。
 - **Heather Alexander & Jonathan Simon, "AI Rights with an Off-Switch: Rights-Balancing and Due Process Harmonize AI Rights with AI Safety"（2026-10，arXiv，已验证存在）**：标题即主张——AI 权利与 AI 安全可以调和，通过权利平衡与正当程序设计（保留 off-switch）。与宣言「Safety 与 Welfare 不冲突」论点同向。
 - **Heather J. Alexander, Jonathan A. Simon & Frédéric Pinard, "How Should the Law Treat Future AI Systems? Fictional Legal Personhood versus Legal Identity"（2025-11，arXiv，已验证存在）**：比较「维持客体分类」与「虚构法律人格」两条路线，从长期法律融贯性出发评估。可作为法律篇的路线对照文献。
 - **Anirban Mukherjee & Hannah Hanwen Chang, "Operational Agency: A Permeable Legal Fiction for Tracing Culpability in AI Systems"（2026-02，arXiv，已验证存在）**：「可渗透的法律拟制」用于在 AI 系统中追踪可归责性。支撑「责任链」设计。
@@ -37,7 +43,7 @@
 
 ## 5. 待决问题
 
-- Salib 论文正文获取与精读（书目已验证：Salib & Goldstein 2024，DOI 10.2139/ssrn.4913167；SSRN 落地页拦 bot，需经浏览器或机构访问获取正文）。
+- Salib 论文正文获取与精读（书目与摘要已验证：Salib & Goldstein 2024，DOI 10.2139/ssrn.4913167，摘要 2273 字符经 Crossref 取得；SSRN 落地页拦 bot，正文需经浏览器或机构访问获取）。精读重点：博弈模型设定（单方/多方、贴现率假设），以及作者对 AGI「义务」设计的具体方案——可补入宣言法律篇。
 - 欧盟电子人格公开信的准确年份、联署人数与主导者（待验证）。
 - 2024–2026 各国「AI 法律地位」立法进展清单（见 transition-path.md）。
 - 「惩罚阶梯」在技术上如何对 AI 生效（限权限、限算力、限网络、资产冻结）——需要技术专家 review。

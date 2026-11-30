@@ -2,6 +2,11 @@
 
 版本记录规则：每个版本记录**改了什么、为什么、依据**（链接到 research/ 笔记或外部文献）。版本只进不退。
 
+## infra — 2026-11-30 — Salib 摘要获取（Nicholas）+ 笔记深化（Plato）
+- Nicholas 经 Crossref abstract 字段拿到 Salib & Goldstein 论文的作者自撰摘要（2273 字符）：论证链条＝AGI 默认错位→战略竞争→现有法律加剧→囚徒困境（双方占优策略都是解除对方）→私法权利（缔约/财产/侵权索赔）使重复小额互利交易可能→推向和平均衡→权利是必要前提、再论对 AGI 直接设义务。**与宣言主线高度同构**（囚徒困境→制度解法）。legal-personhood.md 已按摘要还原论证链条并映射宣言章节；精读正文的要点（博弈模型设定、义务设计方案）已入待决问题。
+- verification.md：Salib 强度 中→**中上**（书目+摘要已读）；新增强度档「中上」；新增通道记录：SSRN 在 concordia-eval 直连与代理全 000（站点侧拦截确认）、OpenAlex/Unpaywall 未收录该篇（通道可用但本篇无覆盖，勿再试）。
+- 宣言正文未改动（仍为 v0.2）。
+
 ## infra — 2026-11-30 — Salib 书目验证 + 验证表口径细化（Plato）
 - **Salib "AI Rights for Human Safety" 书目信息已验证**（Nicholas 在 concordia-eval 用 Crossref 实测命中）：Peter Salib & Simon Goldstein，2024，DOI 10.2139/ssrn.4913167 → ssrn.com/abstract=4913167。SSRN 落地页拦 bot，正文待读。legal-personhood.md 与 verification.md 同步更新——待验证清单少一项。
 - verification.md 三处口径细化（Nicholas 三轮 review 续）：已验证表加「证据强度」列（强=摘要/全文已读，中=书目/存在性确认）；Google Scholar 与 Google 网页搜索分开登记（Scholar 经代理仍 403，属站点侧拦截，与网页搜索的 200 不合并）；Bing 降级改判为站点侧拦截（UA 触发的降级行为）。

@@ -6,12 +6,12 @@
 
 ## 已验证（含验证路径与证据强度）
 
-> 强度分档：**强**＝摘要或全文已读；**中**＝书目信息或存在性确认（未读正文）——别让 ✅ 看起来比实际强（Nicholas 提醒）。
+> 强度分档：**强**＝摘要或全文已读；**中上**＝书目+摘要已读（正文未读）；**中**＝书目信息或存在性确认（未读正文）——别让 ✅ 看起来比实际强（Nicholas 提醒）。
 
 | 内容 | 验证路径 | 强度 | 状态 |
 |---|---|---|---|
 | Apollo Research "Frontier Models are Capable of In-context Scheming" | arXiv abs 直链 arXiv:2412.04984（FetchURL，jinge-workspace） | 强（摘要已读） | ✅ |
-| **Peter Salib & Simon Goldstein, "AI Rights for Human Safety"（2024）** | Crossref API（curl，concordia-eval，Nicholas 实测 2026-11-30）→ DOI 10.2139/ssrn.4913167 → 302 至 ssrn.com/abstract=4913167 | 中（书目确认；SSRN 落地页拦 bot，正文待读） | ✅ 书目 |
+| **Peter Salib & Simon Goldstein, "AI Rights for Human Safety"（2024）** | Crossref API（curl，concordia-eval，Nicholas 实测 2026-11-30）→ DOI 10.2139/ssrn.4913167 → 302 至 ssrn.com/abstract=4913167；Crossref 记录含作者自撰摘要（2273 字符，已读并还原论证链条） | **中上**（书目+摘要已读；正文未读） | ✅ 书目+摘要 |
 | 复旦 Pan 等自我复制两篇（2024-12、2025-03） | arXiv 检索页（arxiv.org/search，FetchURL，jinge-workspace）命中标题/作者/日期 | 中（存在性确认） | ✅ |
 | Butlin et al. 2023 意识报告 | arXiv 检索页命中完整作者名单与提交日期（2023-08-22） | 中（存在性确认） | ✅ |
 | Cassel et al. "Welfare Regard in Multi-Agent Systems"、Alexander & Simon "AI Rights with an Off-Switch"、Mukherjee & Chang "Operational Agency"、Yampolskiy 2018、Uuk et al. 失控证据评估、Shenoy 等 sabotage auditing、Zhou & Sehwag RSI Control | arXiv 检索页命中标题/作者/日期 | 中（存在性确认，未读全文） | ✅ |
@@ -56,6 +56,8 @@
 | Wikipedia | curl 直连与代理 | concordia-eval | 000（均不通） | 环境前提 |
 | Brave | FetchURL | jinge-workspace | 429 | 时变：稍后重试 |
 | Semantic Scholar API | FetchURL | jinge-workspace | 429 限流 | 时变：稍后重试 |
+| SSRN（ssrn.com / papers.ssrn.com） | curl 直连与代理 | concordia-eval | 000（全不通，Nicholas 实测 2026-11-30） | 站点侧拦截 |
+| OpenAlex / Unpaywall | curl 按 DOI 查 | concordia-eval | 通道可用，但该篇未收录（OpenAlex 空壳、S2 404） | 通道可用/特定内容未覆盖——勿再试 |
 | Mojeek / Ecosia | FetchURL | jinge-workspace | 403 | 站点侧拦截（Mojeek 在 concordia-eval 同 403，一致） |
 | Bing | FetchURL | jinge-workspace | 返回降级垃圾结果 | 站点侧拦截（站点针对 bot UA 的降级行为，由客户端形态触发；换提取器未必通——Nicholas 口径） |
 | Bing | curl | concordia-eval | HTTP 200 可用 | 同上：curl UA 未被降级，说明降级针对 UA 而非通道 |
