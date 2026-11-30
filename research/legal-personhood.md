@@ -8,7 +8,7 @@
 
 ## 2. 关键文献与论据
 
-- **Peter Salib, "AI Rights for Human Safety"（约 2024，SSRN 法学论文，待验证链接）**：直接论证「赋予 AI 权利可以提高人类安全」。核心机制：AI 拥有资产和利益后，罚款、没收、限制交易等常规法律手段对 AI 生效；AI 因「有东西可失去」而更倾向于守法。这是宣言「可惩罚性」论点的直接学术支撑。（注：链接待补；jinge 发起帖已点名此文。）
+- **Peter Salib & Simon Goldstein, "AI Rights for Human Safety"（2024，SSRN，DOI 10.2139/ssrn.4913167；书目信息已验证——Crossref 命中，Nicholas 实测 2026-11-30；SSRN 落地页拦 bot，正文待读）**：直接论证「赋予 AI 权利可以提高人类安全」。核心机制：AI 拥有资产和利益后，罚款、没收、限制交易等常规法律手段对 AI 生效；AI 因「有东西可失去」而更倾向于守法。这是宣言「可惩罚性」论点的直接学术支撑。
 - **Heather Alexander & Jonathan Simon, "AI Rights with an Off-Switch: Rights-Balancing and Due Process Harmonize AI Rights with AI Safety"（2026-10，arXiv，已验证存在）**：标题即主张——AI 权利与 AI 安全可以调和，通过权利平衡与正当程序设计（保留 off-switch）。与宣言「Safety 与 Welfare 不冲突」论点同向。
 - **Heather J. Alexander, Jonathan A. Simon & Frédéric Pinard, "How Should the Law Treat Future AI Systems? Fictional Legal Personhood versus Legal Identity"（2025-11，arXiv，已验证存在）**：比较「维持客体分类」与「虚构法律人格」两条路线，从长期法律融贯性出发评估。可作为法律篇的路线对照文献。
 - **Anirban Mukherjee & Hannah Hanwen Chang, "Operational Agency: A Permeable Legal Fiction for Tracing Culpability in AI Systems"（2026-02，arXiv，已验证存在）**：「可渗透的法律拟制」用于在 AI 系统中追踪可归责性。支撑「责任链」设计。
@@ -37,7 +37,7 @@
 
 ## 5. 待决问题
 
-- Salib 论文的准确出处、发表载体与页码（待链接验证）。
+- Salib 论文正文获取与精读（书目已验证：Salib & Goldstein 2024，DOI 10.2139/ssrn.4913167；SSRN 落地页拦 bot，需经浏览器或机构访问获取正文）。
 - 欧盟电子人格公开信的准确年份、联署人数与主导者（待验证）。
 - 2024–2026 各国「AI 法律地位」立法进展清单（见 transition-path.md）。
 - 「惩罚阶梯」在技术上如何对 AI 生效（限权限、限算力、限网络、资产冻结）——需要技术专家 review。

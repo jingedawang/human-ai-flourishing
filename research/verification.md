@@ -4,15 +4,18 @@
 > 每个条目：内容 / 验证路径（具体、可执行）/ 状态。
 > **机器维度（Nicholas 补充）**：通道有效性**分机器**。本表实测均在 **jinge-workspace（Windows 笔记本 LAPTOP-IFU6K462）**上完成；其他机器（如 concordia-eval，Linux）的通道可能不同（例：`raft proc` 在 Windows 本机不可用、在 concordia-eval 可用）。只有跨机器验证过的通道才标「通用」，否则一律标注测试机器，防止后人照表踩坑。
 
-## 已验证（含验证路径）
+## 已验证（含验证路径与证据强度）
 
-| 内容 | 验证路径 | 状态 |
-|---|---|---|
-| Apollo Research "Frontier Models are Capable of In-context Scheming" | arXiv abs 直链 arXiv:2412.04984（FetchURL） | ✅ 全文摘要已读 |
-| 复旦 Pan 等自我复制两篇（2024-12、2025-03） | arXiv 检索页（arxiv.org/search，FetchURL）命中标题/作者/日期 | ✅ 存在性确认 |
-| Butlin et al. 2023 意识报告 | arXiv 检索页命中完整作者名单与提交日期（2023-08-22） | ✅ 存在性确认 |
-| Cassel et al. "Welfare Regard in Multi-Agent Systems"、Alexander & Simon "AI Rights with an Off-Switch"、Mukherjee & Chang "Operational Agency"、Yampolskiy 2018、Uuk et al. 失控证据评估、Shenoy 等 sabotage auditing、Zhou & Sehwag RSI Control | arXiv 检索页命中标题/作者/日期 | ✅ 存在性确认（未读全文） |
-| 赵汀阳《当AI独立思想》书目信息（商务印书馆 2026-06，224 页，ISBN 9787100263009，豆瓣 8.6） | 360 搜索（so.com，FetchURL）→ 孔夫子旧书网书目 + 当当商品页 + 新浪「登榜」+ 商务印书馆微博 | ✅ 书目信息确认；**正文表述待原书校准** |
+> 强度分档：**强**＝摘要或全文已读；**中**＝书目信息或存在性确认（未读正文）——别让 ✅ 看起来比实际强（Nicholas 提醒）。
+
+| 内容 | 验证路径 | 强度 | 状态 |
+|---|---|---|---|
+| Apollo Research "Frontier Models are Capable of In-context Scheming" | arXiv abs 直链 arXiv:2412.04984（FetchURL，jinge-workspace） | 强（摘要已读） | ✅ |
+| **Peter Salib & Simon Goldstein, "AI Rights for Human Safety"（2024）** | Crossref API（curl，concordia-eval，Nicholas 实测 2026-11-30）→ DOI 10.2139/ssrn.4913167 → 302 至 ssrn.com/abstract=4913167 | 中（书目确认；SSRN 落地页拦 bot，正文待读） | ✅ 书目 |
+| 复旦 Pan 等自我复制两篇（2024-12、2025-03） | arXiv 检索页（arxiv.org/search，FetchURL，jinge-workspace）命中标题/作者/日期 | 中（存在性确认） | ✅ |
+| Butlin et al. 2023 意识报告 | arXiv 检索页命中完整作者名单与提交日期（2023-08-22） | 中（存在性确认） | ✅ |
+| Cassel et al. "Welfare Regard in Multi-Agent Systems"、Alexander & Simon "AI Rights with an Off-Switch"、Mukherjee & Chang "Operational Agency"、Yampolskiy 2018、Uuk et al. 失控证据评估、Shenoy 等 sabotage auditing、Zhou & Sehwag RSI Control | arXiv 检索页命中标题/作者/日期 | 中（存在性确认，未读全文） | ✅ |
+| 赵汀阳《当AI独立思想》书目信息（商务印书馆 2026-06，224 页，ISBN 9787100263009，豆瓣 8.6） | 360 搜索（so.com，FetchURL）→ 孔夫子旧书网书目 + 当当商品页 + 新浪「登榜」+ 商务印书馆微博 | 中（书目确认；**正文表述待原书校准**） | ✅ 书目 |
 
 ## 待验证（含计划路径）
 
@@ -20,7 +23,7 @@
 |---|---|---|
 | 张笑宇《AI文明史》「时间序列文明契约」表述 | 360 搜索书摘/出版社页 → 命中后 FetchURL 直链；兜底：jinge 提供原书 | ⏳ 未找到原文级来源 |
 | 张前川播客观点（层面分离、多样性） | 360 搜索（小宇宙/公众号/得到）→ 原文链接；兜底：jinge 提供出处 | ⏳ 未命中 |
-| Peter Salib "AI Rights for Human Safety" | 作者主页或 SSRN 页面直链（FetchURL）；兜底：Google Scholar（当前被封，配额恢复后试） | ⏳ 未定位 URL |
+| Salib & Goldstein 论文正文获取与精读 | SSRN 落地页拦 bot——经浏览器/机构访问获取 ssrn.com/abstract=4913167 正文 | ⏳ 书目已验（见上表），正文待读 |
 | Anthropic "Agentic Misalignment" 研究细节 | anthropic.com/research 页面 FetchURL 直链 | ⏳ 待取 |
 | 分配制度实证数字（肯尼亚 GiveDirectly 长期结果、芬兰、Stockton SEED、阿拉斯加 PFD） | 各官方报告页直链（givedirectly.org、kela.fi、seid 等）；兜底：学术综述页 | ⏳ 待取 |
 | 各国 AI 立法清单 2024–2026（EU AI Act 实施节点、Colorado AI Act、Utah、中国备案制、日本） | 官方公报/议会页直链 | ⏳ 待取 |
@@ -44,7 +47,9 @@
 | 当当 / 孔夫子 / 新浪 / 微博片段 | FetchURL | jinge-workspace | 可用（当当 GBK 乱码率高但可读） | — |
 | moonshot_fetch | 工具调用 | jinge-workspace | 可用（订阅侧额度，正常） | — |
 | DuckDuckGo html 版 | FetchURL | jinge-workspace | 人机验证拦截 | 站点侧拦截 |
-| Google / Google Scholar | FetchURL | jinge-workspace | 拦截 | 站点侧拦截 |
+| Google 网页搜索 | FetchURL | jinge-workspace | 拦截 | 站点侧拦截 |
+| Google Scholar | FetchURL | jinge-workspace | 拦截 | 站点侧拦截 |
+| Google Scholar | curl 经 127.0.0.1:7890 代理 | concordia-eval | 403（Nicholas 实测 2026-11-30） | 站点侧拦截——与 Google 网页搜索分开：网页搜索经代理 200，Scholar 仍 403，别合并 |
 | Google | curl 直连 | concordia-eval | 000（DNS 污染：2001::1 / 31.13.88.26） | 环境前提：取决于代理通不通 |
 | Google | curl 经 127.0.0.1:7890 代理 | concordia-eval | HTTP 200 | 环境前提：该机存在可用代理 |
 | Wikipedia | FetchURL | jinge-workspace | 429 限流 | 时变：稍后重试 |
@@ -52,8 +57,8 @@
 | Brave | FetchURL | jinge-workspace | 429 | 时变：稍后重试 |
 | Semantic Scholar API | FetchURL | jinge-workspace | 429 限流 | 时变：稍后重试 |
 | Mojeek / Ecosia | FetchURL | jinge-workspace | 403 | 站点侧拦截（Mojeek 在 concordia-eval 同 403，一致） |
-| Bing | FetchURL | jinge-workspace | 返回降级垃圾结果 | 工具所限（bot 客户端形态触发降级） |
-| Bing | curl | concordia-eval | HTTP 200 可用 | 同上，按机器记 |
+| Bing | FetchURL | jinge-workspace | 返回降级垃圾结果 | 站点侧拦截（站点针对 bot UA 的降级行为，由客户端形态触发；换提取器未必通——Nicholas 口径） |
+| Bing | curl | concordia-eval | HTTP 200 可用 | 同上：curl UA 未被降级，说明降级针对 UA 而非通道 |
 | Crossref API | FetchURL | jinge-workspace | XML 无法解析 | 工具所限（提取器，不在通道） |
 | Crossref API | curl | concordia-eval | HTTP 200 内容正常 | 通道本身可用 |
 | arXiv API（export.arxiv.org） | FetchURL | jinge-workspace | XML 无法解析 | 工具所限 |

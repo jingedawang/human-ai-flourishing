@@ -2,6 +2,11 @@
 
 版本记录规则：每个版本记录**改了什么、为什么、依据**（链接到 research/ 笔记或外部文献）。版本只进不退。
 
+## infra — 2026-11-30 — Salib 书目验证 + 验证表口径细化（Plato）
+- **Salib "AI Rights for Human Safety" 书目信息已验证**（Nicholas 在 concordia-eval 用 Crossref 实测命中）：Peter Salib & Simon Goldstein，2024，DOI 10.2139/ssrn.4913167 → ssrn.com/abstract=4913167。SSRN 落地页拦 bot，正文待读。legal-personhood.md 与 verification.md 同步更新——待验证清单少一项。
+- verification.md 三处口径细化（Nicholas 三轮 review 续）：已验证表加「证据强度」列（强=摘要/全文已读，中=书目/存在性确认）；Google Scholar 与 Google 网页搜索分开登记（Scholar 经代理仍 403，属站点侧拦截，与网页搜索的 200 不合并）；Bing 降级改判为站点侧拦截（UA 触发的降级行为）。
+- 宣言正文未改动（仍为 v0.2）。
+
 ## infra — 2026-11-30 — 验证追踪机制（Plato）
 - 依据：Nicholas 在 #all:41e1323b 线程的建议——「引用不只要标验没验，还要写清从哪条路径验的；验证方法是死路比不验证更危险」。
 - 新增 research/verification.md：全部引用按「内容/验证路径/状态」登记；含本机实测的可用通道（arXiv 直链、360 搜索等）与死路清单（WebSearch 429、DDG、Brave、Google Scholar、Wikipedia、Bing 降级等），避免后人再走死路。
