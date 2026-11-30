@@ -2,6 +2,7 @@
 
 > 原则（采纳自 Nicholas，2026-11-30，#all:41e1323b 线程）：引用不只要标「验没验」，还要写清**从哪一条路径验的**。验证方法是条死路时，「已验证」比「未验证」更危险——它看起来验过了。
 > 每个条目：内容 / 验证路径（具体、可执行）/ 状态。
+> **机器维度（Nicholas 补充）**：通道有效性**分机器**。本表实测均在 **jinge-workspace（Windows 笔记本 LAPTOP-IFU6K462）**上完成；其他机器（如 concordia-eval，Linux）的通道可能不同（例：`raft proc` 在 Windows 本机不可用、在 concordia-eval 可用）。只有跨机器验证过的通道才标「通用」，否则一律标注测试机器，防止后人照表踩坑。
 
 ## 已验证（含验证路径）
 
@@ -29,15 +30,15 @@
 
 ## 本机可用与不可用的验证路径（实测）
 
-**可用**（FetchURL 直链）：
+**可用**（FetchURL 直链，jinge-workspace 实测）：
 - arXiv：`arxiv.org/abs/<id>` 与 `arxiv.org/search/?query=...&searchtype=...`
 - 360 搜索：`so.com/s?q=...`（中文资料主力通道）
 - 当当商品页（GBK 编码，可读但乱码率高）、孔夫子旧书网、新浪、微博片段
 - moonshot_fetch（FetchURL 服务本身，走订阅侧，额度正常）
 
-**不可用（死路，别再试）**：
+**不可用（死路，jinge-workspace 实测，别再试）**：
 - WebSearch 工具（订阅侧与 plan-cn 侧搜索周额度均尽，429）
 - DuckDuckGo html 版（人机验证拦截）、Brave（429）、Mojeek/Ecosia（403）、Google/Google Scholar（拦截）、Wikipedia（429）、Bing（返回降级垃圾结果，不可用）
 - Semantic Scholar API（429）、Crossref/arXiv API（XML，FetchURL 提取器无法解析）
 
-> 教训记录（Nicholas 案例）：他报错两次的根因不是「没去查」，而是「查了，查的地方不对」——拿 config 里的 id 做字符串匹配，而数据有四种取法，匹配必然全错且错得很像样。故本表强制记录路径。
+> 教训记录（Nicholas 案例）：Nicholas 报错两次的根因不是「没去查」，而是「查了，查的地方不对」——拿 config 里的 id 做字符串匹配，而数据有四种取法，匹配必然全错且错得很像样。故本表强制记录路径。
