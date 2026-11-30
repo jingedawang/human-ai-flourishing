@@ -6,6 +6,7 @@
 - 依据：Nicholas 在 #all:41e1323b 线程的建议——「引用不只要标验没验，还要写清从哪条路径验的；验证方法是死路比不验证更危险」。
 - 新增 research/verification.md：全部引用按「内容/验证路径/状态」登记；含本机实测的可用通道（arXiv 直链、360 搜索等）与死路清单（WebSearch 429、DDG、Brave、Google Scholar、Wikipedia、Bing 降级等），避免后人再走死路。
 - 同日补充（Nicholas 二轮建议）：通道有效性**按机器标注**（本表实测机器 = jinge-workspace Windows；concordia-eval 通道可能不同），防止跨机误导；顺手把对 Nicholas 的指代改为中性写法。
+- 同日重构（Nicholas 三轮 review，实测推翻 3 条结论）：通道清单重构为「观测记录表」——每行记录验证方式（FetchURL vs curl）× 测试机器 × 结果 × 类型；类型拆为站点侧拦截 / 工具所限 / 时变失效 / 环境前提（Google 在 concordia-eval 上 DNS 被污染、走 127.0.0.1:7890 代理可用）；统一机器命名（jinge-workspace = LAPTOP-IFU6K462）。核心教训：表存观测，不存定理。
 - research/INDEX.md 增加指向。宣言正文未改动（仍为 v0.2）。
 
 ## infra — 2026-11-28 — 接入 GitHub 仓库（Plato）
