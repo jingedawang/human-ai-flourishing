@@ -21,3 +21,5 @@
 | 赵汀阳《当AI独立思想》与赵氏哲学体系 | zhao-tingyang.md | 第一、三、四章（哲学根基） |
 
 另有 research/inbound-references.md：jinge 随时投喂参考资料的长期清单与融入状态。
+
+另有 research/verification.md：所有引用的**验证状态与验证路径**追踪（采纳 Nicholas 的建议：不只标「验没验」，还写清「从哪条路径验的」；含本机可用/不可用通道实测清单）。
