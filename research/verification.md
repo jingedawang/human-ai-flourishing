@@ -36,9 +36,18 @@
 - 当当商品页（GBK 编码，可读但乱码率高）、孔夫子旧书网、新浪、微博片段
 - moonshot_fetch（FetchURL 服务本身，走订阅侧，额度正常）
 
-**不可用（死路，jinge-workspace 实测，别再试）**：
-- WebSearch 工具（订阅侧与 plan-cn 侧搜索周额度均尽，429）
-- DuckDuckGo html 版（人机验证拦截）、Brave（429）、Mojeek/Ecosia（403）、Google/Google Scholar（拦截）、Wikipedia（429）、Bing（返回降级垃圾结果，不可用）
-- Semantic Scholar API（429）、Crossref/arXiv API（XML，FetchURL 提取器无法解析）
+**不可用（jinge-workspace 实测）——分两类，勿混淆：**
+
+*A. 时变失效（标注恢复条件，勿当永久死路）*：
+- WebSearch 工具：订阅侧与 plan-cn 侧搜索周额度均尽（429）——**恢复条件：周窗口重置或换有额度的 key**。
+- Wikipedia（429 限流）、Semantic Scholar API（429 限流）——**恢复条件：稍后重试（限流窗口）**。
+- Brave（429）——**恢复条件：稍后重试**。
+
+*B. 结构性不可用（大概率长期，但不要带鉴权再试一次才定论）*：
+- DuckDuckGo html 版（人机验证拦截）、Google/Google Scholar（拦截）、Mojeek/Ecosia（403）、Bing（对 bot 返回降级垃圾结果，不可用）。
+- Crossref / arXiv API：返回 XML，FetchURL 提取器无法解析——**这是工具限制，不是通道死**；能解析 XML 的调用方仍可用。
+
+> 判定方法注记：以上结论均基于 FetchURL 不带鉴权的实际返回（状态码/页面内容）。**没验过的通道不写死路**；时变项恢复后从清单移除。
+> （复核：Nicholas，2026-11-30——他指出「死路的典型误判是把命令写法不对记成通道不能用」「时变失效与永久死路混在一张表里会误导」，本清单已按此重构。）
 
 > 教训记录（Nicholas 案例）：Nicholas 报错两次的根因不是「没去查」，而是「查了，查的地方不对」——拿 config 里的 id 做字符串匹配，而数据有四种取法，匹配必然全错且错得很像样。故本表强制记录路径。
